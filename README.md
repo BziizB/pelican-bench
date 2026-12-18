@@ -13,10 +13,17 @@ when the endpoint rejects the streaming request with a 4xx response.
 
 ## Install
 
-Requires Python 3.11 or newer:
+Requires Python 3.11 or newer. The package is not on PyPI yet, so install
+from GitHub:
 
 ```sh
-pip install pelican-bench
+pip install git+https://github.com/BziizB/pelican-bench.git
+```
+
+Or as an isolated CLI with pipx:
+
+```sh
+pipx install git+https://github.com/BziizB/pelican-bench.git
 ```
 
 CairoSVG needs the system Cairo library. On Debian or Ubuntu, install it with:
